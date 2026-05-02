@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS holidays ( 
+    id SERIAL PRIMARY KEY,
+    day VARCHAR NOT NULL,
+    date DATE NOT NULL,
+    year INT NOT NULL,
+    occasion VARCHAR NOT NULL,
+    created_at TIMESTAMP DEFAULT NOW()
+);
